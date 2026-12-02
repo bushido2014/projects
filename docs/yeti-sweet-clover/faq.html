@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>FAQ || Sweet Clover Backery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.js"
+    ></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="center" data-max="2xl">
+        <nav class="nav" aria-label="Site" data-panel="drawer">
+          <a href="/" data-brand class="header-logo-link w-nav-brand"
+            ><img src="/img/logo-brand.png"
+          /></a>
+          <button type="button" popovertarget="site-menu" aria-label="Menu">
+            <svg aria-hidden="true" viewBox="0 0 16 16">
+              <path
+                d="M2 4h12M2 8h12M2 12h12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <ul id="site-menu" popover role="list">
+            <li><a href="/">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="faq.html" aria-current="page">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div data-actions>
+            <a class="button icon" href="#" data-size="sm">
+              Get started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="box" data-gap-block="xl">
+      <div class="center" data-max="2xl">
+        <div class="faq-head stack">
+          <p class="before-title">Frequently asked questions</p>
+          <h1>A few things, good to know.</h1>
+          <p>
+            Helpful answers for your next bakery visit, a pickup request or a
+            custom dessert idea. Find a topic below and take your time.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="box">
+      <div class="center" data-max="2xl">
+        <div class="sidebar" data-side="start" data-width="xs" data-gap="lg">
+          <aside data-sticky>
+            <p class="before-title">Find your answer</p>
+            <nav class="toc" aria-label="On this page">
+              <ul role="list">
+                <li>
+                  <a href="#visit-backery" aria-current="true"
+                    >Visiting the bakery</a
+                  >
+                </li>
+                <li><a href="#pickup">Menu & pickup ordering</a></li>
+                <li><a href="#order">Custom desserts</a></li>
+              </ul>
+            </nav>
+            <figure>
+              <img src="img/about/about-celebration.png" />
+            </figure>
+            <div class="stack">
+              <h3>A different question?</h3>
+              <p class="text-sm">
+                Tell us a little about what you’re looking for through Contact.
+              </p>
+              <a href="/hills" class="link icon"
+                >Get in touch
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+              <small class="primary-100"
+                >Phone and email details are coming soon.</small
+              >
+            </div>
+          </aside>
+          <main class="faq-content">
+            <div class="stack border-bottom" id="visit-backery">
+              <p class="before-title">Your local sweet stop</p>
+              <h2 class="faq-content__title">Visiting the bakery</h2>
+            </div>
+            <div class="stack accordion-wrapp">
+              <div class="accordion">
+                <details name="faq">
+                  <summary>Where is Sweet Clover Bakery?</summary>
+                  <p>
+                    Sweet Clover is a local bakery and custom dessert shop in
+                    Maryville, Missouri. The street address is coming soon;
+                    location details will be added here and on Contact.
+                  </p>
+                </details>
+                <details name="faq">
+                  <summary>What are your opening hours?</summary>
+                  <p>
+                    Hours are to be confirmed. Please check the visit
+                    information before making plans; a weekly schedule and any
+                    holiday changes have not yet been provided.
+                  </p>
+                </details>
+                <details name="faq">
+                  <summary>Do you offer delivery?</summary>
+                  <p>
+                    No. Sweet Clover is pickup only. Pickup location, available
+                    times and collection arrangements are to be confirmed.
+                  </p>
+                </details>
+              </div>
+            </div>
+
+            <div class="stack border-bottom faq-pickup" id="pickup">
+              <p class="before-title">Before choosing your treats</p>
+              <h2 class="faq-content__title">Menu & pickup ordering</h2>
+            </div>
+            <div class="stack accordion-wrapp">
+              <div class="accordion">
+                <details name="pickup">
+                  <summary>Can I place a pickup order online?</summary>
+                  <p>
+                    Not yet. The Menu page includes an editable pickup-ordering
+                    preview, but it does not accept orders or payments.
+                    Availability and ordering policies still need confirmation.
+                  </p>
+                </details>
+                <details name="pickup">
+                  <summary>Are the menu items and prices final?</summary>
+                  <p>
+                    The menu items and photographs are illustrative. Current
+                    products, sizes, availability and prices have not yet been
+                    supplied, so prices are not shown. Please confirm the
+                    selection before ordering.
+                  </p>
+                </details>
+                <details name="pickup">
+                  <summary>
+                    What if I have a food allergy or dietary requirement?
+                  </summary>
+                  <p>
+                    Include your requirements in your inquiry and ask for
+                    ingredient and preparation information before ordering.
+                    Allergen handling and dietary options have not been
+                    confirmed; please do not assume an item is suitable.
+                  </p>
+                </details>
+              </div>
+            </div>
+            <div class="stack border-bottom faq-order" id="order">
+              <p class="before-title">For your kind of celebration</p>
+              <h2 class="faq-content__title">Custom desserts</h2>
+            </div>
+            <div class="stack accordion-wrapp">
+              <div class="accordion">
+                <details name="order">
+                  <summary>How do I start a custom-order inquiry?</summary>
+                  <p>
+                    Use the form on Contact to share your occasion, preferred
+                    date, approximate quantity and any flavor or design ideas.
+                    The custom goods gallery on Menu offers illustrative
+                    inspiration.
+                  </p>
+                </details>
+                <details name="order">
+                  <summary>How far ahead should I inquire?</summary>
+                  <p>
+                    Custom-order lead times and date availability are to be
+                    confirmed. Include your preferred date when you inquire; do
+                    not assume a date can be reserved until the details are
+                    confirmed.
+                  </p>
+                </details>
+                <details name="order">
+                  <summary>Does an inquiry confirm my order?</summary>
+                  <p>
+                    No. An inquiry is a starting point, not an order
+                    confirmation. Design, quantity, availability, price, payment
+                    terms and pickup arrangements all need to be confirmed.
+                    Those policies are coming soon.
+                  </p>
+                </details>
+              </div>
+            </div>
+          </main>
+        </div>
+      </div>
+    </section>
+
+    <section class="box section-green">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns section-green__inner" data-align="center">
+            <div data-span="9">
+              <div class="stack" data-gap="lg">
+                <p class="before-title">Still wondering?</p>
+
+                <h2>Let’s start a conversation.</h2>
+                <p>
+                  Share your question, celebration plans or custom dessert idea
+                  on our Contact page.
+                </p>
+              </div>
+            </div>
+            <div data-span="3">
+              <a class="button icon" href="contact.html">
+                Contact Sweet Clover<i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns" data-columns="4" data-gap="2xl">
+            <div class="stack">
+              <img src="img/logo-footer.png" />
+              <p>
+                A local bakery & custom dessert shop. A little sweetness, right
+                here in Maryville.
+              </p>
+              <div class="eyebrow">Maryville, Missouri</div>
+            </div>
+            <div>
+              <div class="footer-title">Explore</div>
+              <ul class="stack footer-menu" data-gap="xs" role="list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Faq</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Plan a visit</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Maryville, Missouri</li>
+                <li>Street address coming soon Hours to be confirmed</li>
+                <li>Pickup only · No delivery</li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Let’s talk sweets</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Contact details coming soon</li>
+                <li>
+                  <a href="/hills" class="link icon"
+                    >Custom-order inquiry
+                    <span class="arow-icon"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></span>
+                  </a>
+                </li>
+                <li>Have a question? Visit our FAQ.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="box footer-bottom">
+            <div class="cluster" data-justify="between">
+              <div><small>© Sweet Clover Bakery</small></div>
+              <div>
+                <small>
+                  Design by <strong>Emma Fournier</strong> (@webdev2group4) •
+                  Licensed under
+                  <a
+                    href="https://creativecommons.org/licenses/by/4.0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    CC BY 4.0
+                  </a>
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

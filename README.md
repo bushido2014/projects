@@ -20,6 +20,8 @@ landing pages, html multipage websites, apps
 
 [tailwind-nft-landing](https://github.com/bushido2014/projects/tree/main/docs/tailwind-nft-landing) -- Landing Page Tailwind CSS + Alpine JS + Swiper JS -- [See Demo](https://bushido2014.github.io/projects/tailwind-nft-landing/)
 
+[yeti-sweet-clover](https://github.com/bushido2014/projects/tree/main/docs/yeti-sweet-clover) -- Multi page website based on [Yeti CSS](https://www.foundationcss.com/yeti/) -- [See Demo](https://bushido2014.github.io/projects/yeti-sweet-clover/)
+
 
 
 

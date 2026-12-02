@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Contact || Sweet Clover Backery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.js"
+    ></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="center" data-max="2xl">
+        <nav class="nav" aria-label="Site" data-panel="drawer">
+          <a href="/" data-brand class="header-logo-link w-nav-brand"
+            ><img src="/img/logo-brand.png"
+          /></a>
+          <button type="button" popovertarget="site-menu" aria-label="Menu">
+            <svg aria-hidden="true" viewBox="0 0 16 16">
+              <path
+                d="M2 4h12M2 8h12M2 12h12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <ul id="site-menu" popover role="list">
+            <li><a href="/">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html" aria-current="page">Contact</a></li>
+          </ul>
+          <div data-actions>
+            <a class="button icon" href="#" data-size="sm">
+              Get started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <section class="box" data-gap-block="xl">
+      <div class="center" data-max="2xl">
+        <div class="contact-head stack">
+          <p class="before-title">Contact & custom-order inquiries</p>
+          <h1>Tell us what you’re dreaming of.</h1>
+          <p>
+            A celebration cake, a gathering of sweet treats or simply a
+            question. Start here with your ideas and the details that matter.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="box" data-gap-block="xl">
+      <div class="center" data-max="2xl">
+        <div class="columns" data-gap="xs-xl">
+          <div data-span="4" class="stack">
+            <figure>
+              <img src="img/backery3.png" alt="backery" />
+            </figure>
+            <div class="stack" data-gap="lg">
+              <p class="before-title">Find your answer</p>
+              <h2>Maryville, Missouri</h2>
+              <dl class="text-sm">
+                <dt>Street address coming soon</dt>
+                <dt>Hours to be confirmed</dt>
+              </dl>
+            </div>
+            <ul
+              class="stack border-y icon-list text-sm"
+              data-gap="xs"
+              role="list"
+            >
+              <li class="icon">
+                <i class="fa-solid fa-phone"></i> Phone number coming soon
+              </li>
+              <li class="icon">
+                <i class="fa-solid fa-envelope"></i> Email address coming soon
+              </li>
+              <li class="icon">
+                <i class="fa-solid fa-bag-shopping"></i> Pickup only · No
+                delivery
+              </li>
+            </ul>
+            <div class="stack">
+              <h4>A note before you inquire</h4>
+              <p class="text-sm">
+                An inquiry is not a confirmed order. Availability, lead times,
+                pricing, payment terms and pickup arrangements all need
+                confirmation.
+              </p>
+              <a href="/hills" class="contact-link icon text-sm"
+                >Read the custom-order FAQs
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </div>
+          <div data-span="8">
+            <form data-border class="box contact-form stack">
+              <div class="stack">
+                <p class="before-title">Let’s start with your idea</p>
+                <h2>Custom-order inquiry</h2>
+                <p class="text-sm">
+                  Share a few details below. Required fields are marked *. This
+                  form is a design preview; submission is not available yet.
+                </p>
+              </div>
+              <div class="grid" data-min="xs" data-columns="2" data-gap="md">
+                <div class="field" data-size="sm">
+                  <button class="button" type="submit">
+                    Save to the logger
+                  </button>
+                </div>
+                <div class="field" data-size="sm">
+                  <button class="button" type="reset" data-emphasis="medium">
+                    Discard changes
+                  </button>
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="name">Your Name</label>
+                  <input
+                    id="name"
+                    type="text"
+                    value="First and last name"
+                    required=""
+                    maxlength="40"
+                  />
+                  <p data-error=""></p>
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="email">Email address</label>
+                  <input
+                    id="email"
+                    type="email"
+                    value="you@example.com"
+                    required=""
+                    maxlength="40"
+                  />
+                  <p data-error=""></p>
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="phone">Phone number</label>
+                  <input
+                    id="phone"
+                    type="text"
+                    value="Your phone number"
+                    maxlength="40"
+                  />
+                  <p id="phone-hint" data-hint>Optional</p>
+                  <p data-error=""></p>
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="occasion">Occasion</label>
+                  <select id="occasion">
+                    <option selected="">Choose an occasion</option>
+                    <option>Every 30 minutes</option>
+                    <option>Every hour</option>
+                  </select>
+                  <p id="occasion-hint" data-hint>Optional</p>
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="installed">Preferred date</label>
+                  <input
+                    id="installed"
+                    type="date"
+                    value="2026-11-30"
+                    required=""
+                  />
+                </div>
+                <div class="field" data-size="sm">
+                  <label for="grid-ref">Approximate servings / quantity</label>
+                  <input
+                    id="grid-ref"
+                    type="text"
+                    value="e.g. 12 servings"
+                    required=""
+                    data-numeric=""
+                  />
+                  <p data-error=""></p>
+                </div>
+              </div>
+              <div class="field" data-size="sm">
+                <label for="desert">Dessert type</label>
+                <select id="desert">
+                  <option selected="">
+                    Cake, cookies, cupcakes or another idea
+                  </option>
+                  <option>Cake</option>
+                  <option>cookies</option>
+                  <option>cupcakes</option>
+                </select>
+              </div>
+              <div class="field" data-size="sm">
+                <label for="message">Tell us about your idea</label>
+                <textarea
+                  id="message"
+                  required=""
+                  placeholder="Colors, flavors, theme and any details you have in mind…"
+                ></textarea>
+              </div>
+              <div class="field" data-size="sm">
+                <label for="text">Allergies or dietary requirements</label>
+                <input
+                  id="text"
+                  type="text"
+                  value="Share any requirements for us to discuss before ordering"
+                  maxlength="40"
+                />
+                <p id="text-hint" data-hint>Optional</p>
+              </div>
+              <div
+                class="field box upload-zone"
+                data-size="sm"
+                data-border
+                data-gap="md"
+                data-size="sm"
+              >
+                <div class="cluster" data-gap="md" data-align="center">
+                  <i class="fa-solid fa-paperclip" aria-hidden="true"></i>
+
+                  <div class="upload-text">
+                    <strong>Attach inspiration (optional)</strong>
+                    <small>Upload preview · File uploads are not enabled</small>
+                  </div>
+
+                  <i
+                    class="fa-solid fa-arrow-up-from-bracket"
+                    aria-hidden="true"
+                  ></i>
+                </div>
+
+                <input
+                  type="file"
+                  id="avatar"
+                  name="avatar"
+                  accept="image/png, image/jpeg"
+                  aria-label="Attach inspiration (optional)"
+                />
+              </div>
+              <div class="field by-check" data-size="sm">
+                <input id="by-check" type="checkbox" />
+                <label for="by-check"
+                  >I understand that an inquiry does not confirm an order or
+                  reserve a date. Details must be confirmed before any order is
+                  placed.</label
+                >
+              </div>
+              <div>
+                <button type="submit" class="button icon">
+                  Submit
+                  <i class="fa-solid fa-arrow-right"></i>
+                </button>
+              </div>
+              <small
+                >Nothing is sent from this preview. Contact details and response
+                arrangements are coming soon.</small
+              >
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="box contact-article" data-gap-block="2xl">
+      <div class="center" data-max="2xl">
+        <article class="columns" data-align="center" data-gap="xl">
+          <figure>
+            <img src="img/about/about-celebration.png" />
+          </figure>
+          <div class="stack">
+            <p class="before-title">Before you stop by</p>
+            <h2>A little planning. A lovely bakery visit.</h2>
+            <p>
+              Sweet Clover is in Maryville, Missouri. Please wait for the
+              confirmed street address and hours before planning a visit or
+              arranging a pickup.
+            </p>
+            <p class="text-sm">
+              No delivery is offered. Pickup times, collection details and
+              ordering policies are to be confirmed.
+            </p>
+            <a href="/faq.html" class="link icon"
+              >See visitor FAQs
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="box section-green">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns section-green__inner" data-align="center">
+            <div data-span="9">
+              <div class="stack" data-gap="lg">
+                <p class="before-title">A little inspiration first?</p>
+
+                <h2>See what catches your eye.</h2>
+                <p>
+                  Explore pastries, bread and the custom goods gallery before
+                  starting your inquiry.
+                </p>
+              </div>
+            </div>
+            <div data-span="3">
+              <a class="button icon" href="menu.html">
+                Browse the menu<i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns" data-columns="4" data-gap="2xl">
+            <div class="stack">
+              <img src="img/logo-footer.png" />
+              <p>
+                A local bakery & custom dessert shop. A little sweetness, right
+                here in Maryville.
+              </p>
+              <div class="eyebrow">Maryville, Missouri</div>
+            </div>
+            <div>
+              <div class="footer-title">Explore</div>
+              <ul class="stack footer-menu" data-gap="xs" role="list">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Menu</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Faq</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Plan a visit</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Maryville, Missouri</li>
+                <li>Street address coming soon Hours to be confirmed</li>
+                <li>Pickup only · No delivery</li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Let’s talk sweets</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Contact details coming soon</li>
+                <li>
+                  <a href="/hills" class="link icon"
+                    >Custom-order inquiry
+                    <span class="arow-icon"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></span>
+                  </a>
+                </li>
+                <li>Have a question? Visit our FAQ.</li>
+              </ul>
+            </div>
+          </div>
+          <div class="box footer-bottom">
+            <div class="cluster" data-justify="between">
+              <div><small>© Sweet Clover Bakery</small></div>
+              <div>
+                <small>
+                  Design by <strong>Emma Fournier</strong> (@webdev2group4) •
+                  Licensed under
+                  <a
+                    href="https://creativecommons.org/licenses/by/4.0/"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    CC BY 4.0
+                  </a>
+                </small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="ie=edge" />
+    <title>Sweet Clover Backery</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.css"
+    />
+
+    <link rel="stylesheet" href="styles.css" />
+    <script
+      type="module"
+      src="https://cdn.jsdelivr.net/npm/@foundation/yeti@next/dist/yeti.min.js"
+    ></script>
+  </head>
+  <body>
+    <header class="header">
+      <div class="center" data-max="2xl">
+        <nav class="nav" aria-label="Site" data-panel="drawer">
+          <a href="/" data-brand class="header-logo-link w-nav-brand"
+            ><img src="/img/logo-brand.png"
+          /></a>
+          <button type="button" popovertarget="site-menu" aria-label="Menu">
+            <svg aria-hidden="true" viewBox="0 0 16 16">
+              <path
+                d="M2 4h12M2 8h12M2 12h12"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+          <ul id="site-menu" popover role="list">
+            <li><a href="/" aria-current="page">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="about-us.html">About Us</a></li>
+            <li><a href="faq.html">FAQ</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+          <div data-actions>
+            <a class="button icon" href="#" data-size="sm">
+              Get started <i class="fa-solid fa-arrow-right"></i>
+            </a>
+          </div>
+        </nav>
+      </div>
+    </header>
+    <section class="top-head box" data-gap-block="2xl">
+      <div
+        class="center columns"
+        data-gap="xl"
+        data-threshold="lg"
+        data-max="2xl"
+      >
+        <div data-span="8">
+          <p class="before-title">Find your favorite</p>
+          <h1>Something for every kind of day.</h1>
+          <p>
+            Start with a few sweet possibilities, then explore each part of the
+            menu.
+          </p>
+        </div>
+        <div data-span="4" class="grid" data-justify="center" data-align="end">
+          <div class="btn-wrapp">
+            <a href="#" class="icon"
+              >View the full menu
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="box" data-gap-block="lg">
+      <div class="center" data-max="2xl">
+        <div class="columns" data-threshold="lg">
+          <article class="article-card box stack">
+            <img src="img/backery1.png" alt="A mountain trail at dawn" />
+            <div class="article-card__body">
+              <div class="article-cat">Breakfast & pastries</div>
+              <h3>A softer start</h3>
+              <p>Buttery layers, sweet spirals and a reason to slow down.</p>
+            </div>
+            <div class="article-card__footer">
+              <a href="/hills" class="article-link icon"
+                >Explore breakfast & pastries
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </article>
+          <article class="article-card box stack">
+            <img src="img/backery2.png" alt="A mountain trail at dawn" />
+            <div class="article-card__body">
+              <div class="article-cat">Bread</div>
+              <h3>Break bread together</h3>
+              <p>Crusty loaves and simple comforts for the table.</p>
+            </div>
+            <div class="article-card__footer">
+              <a href="/hills" class="article-link icon"
+                >Explore bread
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </article>
+          <article class="article-card box stack">
+            <img src="img/backery3.png" alt="A mountain trail at dawn" />
+            <div class="article-card__body">
+              <div class="article-cat">Custom goods</div>
+              <h3>Celebrate your way</h3>
+              <p>A little inspiration for birthdays, gatherings and more.</p>
+            </div>
+            <div class="article-card__footer">
+              <a href="/hills" class="article-link icon"
+                >See the custom goods gallery
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+          </article>
+        </div>
+        <div class="info-text">
+          <p>
+            Products and photography are illustrative. Current selection,
+            availability and prices are to be confirmed.
+          </p>
+        </div>
+      </div>
+    </section>
+    <section class="special box">
+      <div class="center" data-max="2xl">
+        <div
+          class="columns"
+          data-threshold="lg"
+          data-align="center"
+          data-gap="xl"
+        >
+          <div class="image">
+            <figure>
+              <img src="img/special-big.png" />
+            </figure>
+          </div>
+          <div class="stack">
+            <p class="before-title">The everyday kind of special</p>
+            <h2>A good loaf. A lovely little ritual.</h2>
+            <p>
+              For the breakfast table, the lunch break or a meal shared with
+              friends. Take a closer look at the bread side of Sweet Clover.
+            </p>
+            <div>
+              <a
+                class="button icon"
+                href="#"
+                data-emphasis="medium"
+                data-size="md"
+              >
+                Browse bread
+                <span><i class="fa-solid fa-arrow-right"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="box welcome border-y">
+      <div class="center" data-max="2xl">
+        <div
+          class="columns"
+          data-threshold="lg"
+          data-justify="center"
+          data-columns="3"
+        >
+          <div class="welcome-item">
+            <div class="icon">
+              <img src="img/croissant.png" />
+              <div>
+                <h4>Everyday little pleasures</h4>
+                <p>Breakfast, pastries & bread</p>
+              </div>
+            </div>
+          </div>
+          <div class="welcome-item">
+            <div class="icon">
+              <img src="img/cake.png" />
+              <div>
+                <h4>Made for your moments</h4>
+                <p>Custom dessert inquiries</p>
+              </div>
+            </div>
+          </div>
+          <div class="welcome-item">
+            <div class="icon">
+              <img src="img/map-pin.png" />
+              <div>
+                <h4>Rooted in Maryville</h4>
+                <p>Local pickup · No delivery</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="things box">
+      <div class="center" data-max="2xl">
+        <div
+          class="columns"
+          data-threshold="lg"
+          data-align="center"
+          data-gap="xl"
+        >
+          <div class="stack">
+            <p class="before-title">Your local bakery in Maryville, Missouri</p>
+            <h2>Good things, baked close to home.</h2>
+            <p>
+              A flaky pastry. A loaf to share. A cake for your kind of
+              celebration. Find a little sweetness at Sweet Clover Bakery.
+            </p>
+            <div class="buttons-wrap" data-gap="lg">
+              <a class="button icon" href="#">
+                Explore the menu <i class="fa-solid fa-arrow-right"></i>
+              </a>
+              <a href="/hills" class="link icon"
+                >Plan your visit
+                <span class="arow-icon"
+                  ><i class="fa-solid fa-arrow-right"></i
+                ></span>
+              </a>
+            </div>
+            <div class="things-lst">
+              <span>LOCAL BAKERY </span> / <span>CUSTOM DESSERTS</span> /
+              <span> PICKUP ONLY</span>
+            </div>
+          </div>
+          <div class="things-img">
+            <figure>
+              <img src="img/backery-lg.png" />
+            </figure>
+            <div
+              class="columns links-bottom"
+              data-threshold="md"
+              data-justify="between"
+              data-gap="xs"
+              data-align="center"
+            >
+              <small>A little inspiration for your next bakery stop.</small>
+              <a href="#celebration-id" class="link-to icon"
+                >SCROLL TO EXPLORE
+                <span><i class="fa-solid fa-arrow-down-long"></i></span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      class="box celebration hero"
+      data-max="md"
+      data-max="md"
+      data-gap="lg"
+    >
+      <div class="center" data-max="2xl" id="celebration-id">
+        <div
+          class="columns"
+          data-threshold="lg"
+          data-align="center"
+          data-gap="xl"
+        >
+          <div class="stack" data-gap="xl" data-span="4">
+            <p class="before-title-small">For moments worth marking</p>
+            <h2>Your occasion. Your own kind of sweet.</h2>
+            <p>
+              A birthday, a graduation, a gathering just because. Explore custom
+              dessert ideas and tell us what you have in mind.
+            </p>
+            <div class="btn-wrapp">
+              <a
+                class="button icon"
+                href="#"
+                data-size="md"
+                data-variant="white"
+              >
+                Browse bread
+                <span><i class="fa-solid fa-arrow-right"></i></span>
+              </a>
+            </div>
+            <a href="/hills" class="link icon"
+              >Browse the inspiration gallery
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+            <small
+              >Designs shown are inspiration only. Availability, timing and
+              pricing are to be confirmed.</small
+            >
+          </div>
+          <div
+            class="grid celebration-img"
+            data-span="6"
+            data-gap="xl"
+            data-align="center"
+          >
+            <figure>
+              <img src="img/cele-big.png" />
+            </figure>
+            <figure>
+              <img src="img/cele-small.png" />
+              <figcaption>Small details. Sweet possibilities.</figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="box order" data-gap-block="xs-2xl">
+      <div class="center" data-max="2xl">
+        <div class="columns section-title">
+          <div data-span="8">
+            <p class="before-title-small">For moments worth marking</p>
+            <h2>Your next sweet stop, made simple.</h2>
+          </div>
+          <div data-span="4">
+            <a href="/hills" class="link icon"
+              >Make an order
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+        </div>
+        <div class="grid" data-min="sm" data-columns="3" data-gap="md">
+          <div class="order-item box stack border-top">
+            <div class="order-item__label">01</div>
+            <div>
+              <h3>Find something you love</h3>
+            </div>
+            <div>
+              <p>
+                Browse breakfast, pastries, bread or the custom goods gallery.
+              </p>
+            </div>
+          </div>
+          <div class="order-item box stack border-top">
+            <div class="order-item__label">02</div>
+            <div>
+              <h3>Choose your path</h3>
+            </div>
+            <div>
+              <p>
+                Build a pickup request or share your custom dessert idea through
+                Contact.
+              </p>
+            </div>
+          </div>
+          <div class="order-item box stack border-top">
+            <div class="order-item__label">03</div>
+            <div>
+              <h3>Confirm, then collect</h3>
+            </div>
+            <div>
+              <p>
+                Availability and pickup details need confirmation. All orders
+                are pickup only; no delivery.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="box neighborhood" data-gap-block="lg">
+      <div class="center" data-max="2xl">
+        <article
+          class="media"
+          data-width="sm"
+          data-max="md"
+          data-ratio="3/2"
+          data-gap="xl"
+          data-align="center"
+        >
+          <div class="stack">
+            <p class="before-title">For moments worth marking</p>
+            <h2>Your next sweet stop, made simple.</h2>
+            <p>
+              Sweet Clover is a local bakery and custom dessert shop in
+              Maryville, Missouri. For a break between classes, a treat to bring
+              home or a reason to gather, there’s a sweet place to start.
+            </p>
+          </div>
+          <figure>
+            <img src="img/neighborhood.jpg" />
+          </figure>
+        </article>
+      </div>
+    </section>
+    <section class="visit box border-y" data-gap-block="lg">
+      <div class="center" data-max="2xl">
+        <div class="grid" data-min="2xs" data-columns="2" data-gap="2xl">
+          <div class="stack" data-gap="xl">
+            <p class="before-title">Come say hello</p>
+            <div class="visit-title">
+              <h2>Make room for a bakery stop.</h2>
+            </div>
+            <a href="/hills" class="link icon"
+              >Visit & contact information
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+          <div class="visit-list">
+            <ul class="stack" data-gap="xs" role="list">
+              <li class="icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>Find us</small>
+                  <p>Maryville, Missouri</p>
+                  <small>Street address coming soon</small>
+                </div>
+              </li>
+              <li class="icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>Find us</small>
+                  <p>Maryville, Missouri</p>
+                  <small>Street address coming soon</small>
+                </div>
+              </li>
+              <li class="icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <div>
+                  <small>Find us</small>
+                  <p>Maryville, Missouri</p>
+                  <small>Street address coming soon</small>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="box home-faq" data-gap-block="lg">
+      <div class="center" data-max="2xl">
+        <div class="grid" data-min="2xs" data-columns="2" data-gap="2xl">
+          <div class="stack" data-gap="xl">
+            <p class="before-title">A few helpful answers</p>
+
+            <h2>Good to know before you go.</h2>
+
+            <a href="/hills" class="link icon"
+              >Read all FAQs
+              <span class="arow-icon"
+                ><i class="fa-solid fa-arrow-right"></i
+              ></span>
+            </a>
+          </div>
+          <div class="faq-answers">
+            <div class="accordion">
+              <details name="faq">
+                <summary>Do you offer delivery?</summary>
+                <p>
+                  No. Sweet Clover is pickup only. Pickup arrangements and
+                  ordering details are to be confirmed.
+                </p>
+              </details>
+              <details name="faq">
+                <summary>How do I ask about a custom dessert?</summary>
+                <p>
+                  Use the custom-order inquiry on Contact to share your
+                  occasion, ideas and preferred date. An inquiry is not a
+                  confirmed order.
+                </p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="box section-green">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns section-green__inner" data-align="center">
+            <div data-span="9">
+              <div class="stack" data-gap="lg">
+                <p class="before-title">A little something sweet</p>
+
+                <h2>Let’s make something sweet.</h2>
+                <p>
+                  Explore the menu for everyday favorites, or start with an idea
+                  for your next celebration.
+                </p>
+              </div>
+            </div>
+            <div data-span="3">
+              <a class="button icon" href="#">
+                Explore the menu <i class="fa-solid fa-arrow-right"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer class="footer">
+      <div class="center" data-max="2xl">
+        <div class="box">
+          <div class="columns" data-columns="4" data-gap="2xl">
+            <div class="stack">
+              <img src="img/logo-footer.png" />
+              <p>
+                A local bakery & custom dessert shop. A little sweetness, right
+                here in Maryville.
+              </p>
+              <div class="eyebrow">Maryville, Missouri</div>
+            </div>
+            <div>
+              <div class="footer-title">Explore</div>
+              <ul class="stack footer-menu" data-gap="xs" role="list">
+                <li><a href="/">Home</a></li>
+                <li><a href="index.html">Menu</a></li>
+                <li><a href="about-us.html">About</a></li>
+                <li><a href="#">Faq</a></li>
+                <li><a href="#">Contact</a></li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Plan a visit</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Maryville, Missouri</li>
+                <li>Street address coming soon Hours to be confirmed</li>
+                <li>Pickup only · No delivery</li>
+              </ul>
+            </div>
+            <div>
+              <div class="footer-title">Let’s talk sweets</div>
+              <ul class="stack" data-gap="xs" role="list">
+                <li>Contact details coming soon</li>
+                <li>
+                  <a href="/hills" class="link icon"
+                    >Custom-order inquiry
+                    <span class="arow-icon"
+                      ><i class="fa-solid fa-arrow-right"></i
+                    ></span>
+                  </a>
+                </li>
+                <li>Have a question? Visit our FAQ.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <div class="box footer-bottom">
+          <div class="cluster" data-justify="between">
+            <div><small>© Sweet Clover Bakery</small></div>
+            <div>
+              <small>
+                Design by <strong>Emma Fournier</strong> (@webdev2group4) •
+                Licensed under
+                <a
+                  href="https://creativecommons.org/licenses/by/4.0/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  CC BY 4.0
+                </a>
+              </small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
